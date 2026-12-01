@@ -37,7 +37,7 @@ Status: work in progress. Engineering (VLAN 20) PCs cannot reach the servers in 
 
 - **campus-network:** topology and `.pkt` only. Some links were still coming up in the screenshot.
 - **static-routing** and **ospf-routing:** topology and `.pkt` only.
-- **vlans-stp:** `.pkt` only for now.
+- **vlans-stp:** topology and `.pkt` only. In the screenshot, one of the two links between the switches is orange: STP has blocked it to prevent a loop.
 
 More configs and verification output (`show ip route`, `show ip ospf neighbor`, `show spanning-tree`, ping results) will be added lab by lab.
 
